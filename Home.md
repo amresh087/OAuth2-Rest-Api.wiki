@@ -18,6 +18,8 @@ How to run it
 
 Test the test endpoint:
 
+[download oauth2.postman_collection](https://github.com/amresh087/imageRepo/blob/master/oauth2.postman_collection.json)
+
 ### curl http://localhost:8888/api/v1/test/list
 
 You receive the following JSON response, which indicates you are not authorized to access the resource:
